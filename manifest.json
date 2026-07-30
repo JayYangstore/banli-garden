@@ -1,0 +1,23 @@
+{
+  "name": "板栗花园",
+  "short_name": "板栗花园",
+  "description": "板栗的暑假作业 × 植物大战僵尸 — 完成作业赚能量，买植物打僵尸！",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f0fdf4",
+  "theme_color": "#16a34a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
